@@ -1,0 +1,78 @@
+```markdown
+# Credit Card Customer Attrition Prediction
+
+## Description
+This project predicts whether a credit card customer is likely to attrite (leave the bank) using machine learning techniques. 
+It uses **Logistic Regression** and **Random Forest** models and visualizes important features using **SHAP**.  
+The project also handles class imbalance using **SMOTE** and includes data visualization for better insights.
+
+---
+
+## Project Structure
+```
+
+Final_Year_Project_CreditCard_Attrition/
+├─ src/          # Python scripts
+│  └─ credit_card_attrition.py
+├─ data/         # Dataset
+│  └─ creditcard.csv
+└─ README.md     # Project overview
+
+````
+
+---
+
+## Libraries Used
+- Python 3.x
+- pandas, numpy
+- matplotlib, seaborn
+- scikit-learn
+- imbalanced-learn (SMOTE)
+- shap
+
+---
+
+## Features
+- Data preprocessing: encoding categorical variables, feature scaling
+- Handling class imbalance with SMOTE
+- Predictive models: Logistic Regression, Random Forest
+- Model evaluation: Classification report, ROC-AUC
+- Feature importance explanation using SHAP
+- Visualizations: Customer attrition distribution, credit limit vs attrition
+
+---
+
+## How to Run
+1. Clone the repository:
+```bash
+git clone https://github.com/Srisivakumar02/Final_Year_Project_CreditCard_Attrition.git
+````
+
+2. Install required Python libraries:
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn shap
+```
+
+3. Run the code:
+
+```bash
+cd src
+python credit_card_attrition.py
+```
+
+
+
+## Dataset
+
+* The dataset (`creditcard.csv`) is placed in the `data/` folder.
+* If using Kaggle sample data, make sure the CSV column names match the code.
+
+
+
+## Author
+
+SRI HARINI SIVAKUMAR
+ECE Graduate | Data Analytics Enthusiast | Python & Machine Learning
+
+
